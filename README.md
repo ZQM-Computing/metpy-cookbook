@@ -28,6 +28,10 @@ Developers who analyze weather and gridded atmospheric data in Python.
 
 **Standing:** This repository is maintained independently. Automated checks cover only the paths and environments configured in its workflows; they do not establish production readiness or operational certification.
 
+## Installation
+
+See [docs/installation.md](docs/installation.md) for clean-environment setup, verification, and optional live-tool prerequisites.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
