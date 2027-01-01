@@ -32,6 +32,8 @@ Developers who analyze weather and gridded atmospheric data in Python.
 
 See [docs/installation.md](docs/installation.md) for clean-environment setup, verification, and optional live-tool prerequisites.
 
+See also [Units, calculations, and gridded data](docs/units-calculations-and-gridded-data.md) for workflow, configuration, validation, and failure-mode guidance.
+
 ## Prerequisites
 
 None of the items below are required for the offline pattern; they apply to live-tool passes.
